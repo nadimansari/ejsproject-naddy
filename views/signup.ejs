@@ -1,0 +1,97 @@
+<%- include('./base/header.ejs') %>
+
+<div class="container mt-5">
+  <div class="row justify-content-center">
+
+    <!-- Left Section: Signup  -->
+    <div class="col-md-6 border-end d-flex flex-column justify-content-center">
+
+      <!-- Signup Card -->
+      <div class="card shadow-lg rounded-3">
+        <div class="card-header bg-success text-white text-center">
+          <h3>Sign Up</h3>
+        </div>
+        <div class="card-body">
+          <form action="/add/user" method="POST">
+            
+            <!-- First Name -->
+            <div class="mb-3">
+              <label for="firstName" class="form-label">First Name</label>
+              <input 
+                type="text" 
+                class="form-control" 
+                id="firstName" 
+                name="firstName" 
+                placeholder="Enter your first name" 
+                required>
+            </div>
+
+            <!-- Last Name -->
+            <div class="mb-3">
+              <label for="lastName" class="form-label">Last Name</label>
+              <input 
+                type="text" 
+                class="form-control" 
+                id="lastName" 
+                name="lastName" 
+                placeholder="Enter your last name" 
+                required>
+            </div>
+
+            <!-- Email -->
+            <div class="mb-3">
+              <label for="email" class="form-label">Email Address</label>
+              <input 
+                type="email" 
+                class="form-control" 
+                id="email" 
+                name="email" 
+                placeholder="Enter your email" 
+                required>
+            </div>
+
+            <!-- Password -->
+            <div class="mb-3">
+              <label for="password" class="form-label">Password</label>
+              <input 
+                type="password" 
+                class="form-control" 
+                id="password" 
+                name="password" 
+                placeholder="Enter your password" 
+                required>
+            </div>
+
+            <!-- Submit Button -->
+            <button type="submit" class="btn btn-success w-100">Sign Up</button>
+
+            <!-- Login Link -->
+            <p class="text-center mt-3">
+              Already have an account? 
+              <a href="/" class="text-decoration-none text-primary">Login here</a>
+            </p>
+          </form>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Right Section: Logo + Project Title -->
+    <div class="col-md-6 text-center d-flex flex-column justify-content-center">
+
+        <!-- Logo Image -->
+        <div class="mx-auto mb-3">
+            <img src="/images/logo.png" alt="Project Logo" 
+                class="img-fluid rounded-circle shadow-lg" 
+                style="width:200px; height:200px; border-radius:50%; border:4px solid #333; object-fit:cover;">
+        </div>
+
+        <!-- Project Title -->
+        <h2 class="fw-bold text-primary">Campus Cloud</h2>
+        <p class="text-muted">Smart Campus, Smarter Future</p>
+
+    </div>
+  </div>
+</div>
+
+<%- include('./base/footer.ejs') %>
